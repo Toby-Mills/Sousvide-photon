@@ -1,7 +1,6 @@
 //--------------------------------------------------------------
 // Included libraries
 //--------------------------------------------------------------
-#include "config.h" //add your own config.h with: char const blynkToken[] = "your-blynk-token-here"
 #include "OneWire.h"
 #include "spark-dallas-temperature/spark-dallas-temperature.h"
 #include "LiquidCrystal_I2C_Spark.h"
